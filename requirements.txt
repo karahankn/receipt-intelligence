@@ -1,0 +1,11 @@
+fastapi
+uvicorn
+google-generativeai
+python-dotenv
+requests
+streamlit
+pandas
+Pillow
+protobuf
+grpcio
+python-multipart

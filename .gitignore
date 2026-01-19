@@ -1,0 +1,13 @@
+#1 Security
+.env
+#2 Unnecessary files
+__pycache__/
+*.pyc
+venv/ 
+#3 System files
+.DS_Store
+.vscode/
+.idea/
+#4 Project files
+receipts.db
+uploads/ 
