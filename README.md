@@ -28,10 +28,6 @@ The system follows a decoupled architecture design:
 4.  Data is validated and stored in **SQLite**.
 5.  Structured data is displayed back to the user.
 
-## 📸 Screenshots
-
-*(Place a screenshot of the Streamlit interface here showing a processed receipt)*
-
 ## 🛠️ How to Run (The Docker Way)
 
 This project is fully containerized. You don't need to install Python or manage dependencies manually.
